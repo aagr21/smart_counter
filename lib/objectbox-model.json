@@ -1,0 +1,182 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "1:8489647512822074420",
+      "lastPropertyId": "11:5112236710511063273",
+      "name": "CounterModel",
+      "properties": [
+        {
+          "id": "1:1070564928480767878",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "3:1619935599209062175",
+          "name": "flowId",
+          "type": 11,
+          "flags": 520,
+          "indexId": "2:7046022139025293649",
+          "relationTarget": "FlowModel"
+        },
+        {
+          "id": "4:2467048632590788426",
+          "name": "name",
+          "type": 9
+        },
+        {
+          "id": "5:6490417233851906974",
+          "name": "backgroundColor",
+          "type": 9
+        },
+        {
+          "id": "6:8774972871469585057",
+          "name": "textColor",
+          "type": 9
+        },
+        {
+          "id": "7:41570883215046373",
+          "name": "value",
+          "type": 6
+        },
+        {
+          "id": "8:3277645480621253369",
+          "name": "incremental",
+          "type": 6
+        },
+        {
+          "id": "9:8285345710578723724",
+          "name": "decremental",
+          "type": 6
+        },
+        {
+          "id": "10:3961315069578798806",
+          "name": "sortOrder",
+          "type": 6
+        },
+        {
+          "id": "11:5112236710511063273",
+          "name": "reset",
+          "type": 6
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "2:1128876718771291491",
+      "lastPropertyId": "6:1775229459636855516",
+      "name": "GroupModel",
+      "properties": [
+        {
+          "id": "1:9131758525292363825",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:5899133617819007731",
+          "name": "name",
+          "type": 9
+        },
+        {
+          "id": "3:7195053768641991981",
+          "name": "backgroundColor",
+          "type": 9
+        },
+        {
+          "id": "4:126836938713335160",
+          "name": "textColor",
+          "type": 9
+        },
+        {
+          "id": "5:785472744663740896",
+          "name": "sortOrder",
+          "type": 6
+        },
+        {
+          "id": "6:1775229459636855516",
+          "name": "gridCount",
+          "type": 6
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "3:8078279286401232781",
+      "lastPropertyId": "3:377102407866793480",
+      "name": "FlowModel",
+      "properties": [
+        {
+          "id": "1:1989743820897538769",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:3696048295012588284",
+          "name": "name",
+          "type": 9
+        },
+        {
+          "id": "3:377102407866793480",
+          "name": "groupId",
+          "type": 11,
+          "flags": 520,
+          "indexId": "3:5601221015726417955",
+          "relationTarget": "GroupModel"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "4:635344827568103403",
+      "lastPropertyId": "4:6498180073131971833",
+      "name": "AddHistoryModel",
+      "properties": [
+        {
+          "id": "1:2676332479198174450",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:1191377100502216199",
+          "name": "action",
+          "type": 9
+        },
+        {
+          "id": "3:2240699930454930729",
+          "name": "createdAt",
+          "type": 12
+        },
+        {
+          "id": "4:6498180073131971833",
+          "name": "counterId",
+          "type": 11,
+          "flags": 520,
+          "indexId": "4:6872039806206520624",
+          "relationTarget": "CounterModel"
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "4:635344827568103403",
+  "lastIndexId": "4:6872039806206520624",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [],
+  "retiredIndexUids": [
+    7584347152513787751
+  ],
+  "retiredPropertyUids": [
+    4906354319518216453
+  ],
+  "retiredRelationUids": [],
+  "version": 1
+}

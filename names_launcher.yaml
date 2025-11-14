@@ -1,0 +1,17 @@
+names_launcher:
+  name:
+    default: "Smart Counter"
+    es: "Contador Inteligente"
+  platforms:
+    android:
+      enable: true
+    ios:
+      enable: true
+    web:
+      enable: true
+    macos:
+      enable: false
+    windows:
+      enable: false
+    linux:
+      enable: false
